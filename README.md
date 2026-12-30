@@ -1,16 +1,21 @@
-## Hi there 👋
+# Hi, I'm Faiz Zakwan 👋
 
-<!--
-**24002897/24002897** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Software Engineering undergraduate at Universiti Malaya (FSKTM). I build mobile apps, web interfaces, and database-driven systems.
 
-Here are some ideas to get you started:
+## 🚀 Featured Projects & Contributions
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### [EcoAlertUM](https://github.com/25006833-2025/EcoAlertUM) *(Contributor)*
+* **Tech:** Kotlin, XML, Google Maps SDK, Firebase (Firestore & Auth)
+* **Role:** Built the Hazard Reporting & Interactive Map module (including the `+ Report` flow, map interactions, and EN/MS localization).
+
+### [SmartLibrarySystem](https://github.com/24002897/SmartLibrarySystem) *(Owner)*
+* **Tech:** Java
+* **Role:** Console-based library management system (WIA1002 Group Project) implementing custom Stack data structures for book borrowing and fine calculation.
+
+### [UMHackathon — BudgetBrain](https://github.com/SyahmiiArs/UMHackathon) *(Contributor)*
+* **Tech:** Python
+* **Role:** GLM-powered personal finance decision assistant built for UMHackathon (Top 30 Finalist).
+
+### [TapTune](https://github.com/marshaelias/TapTune) *(Contributor)*
+* **Tech:** TypeScript
+* **Role:** Collaborative interactive audiobook and dual-user music web app for autism children.
